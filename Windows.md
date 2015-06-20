@@ -1,0 +1,1 @@
+For some guidance on how to get the server up and running on Windows: [read here](http://about.liveplant.io/meetup/progress/2015/06/12/anything-is-possible.html#building-and-running-liveplant-server-on-windows)
